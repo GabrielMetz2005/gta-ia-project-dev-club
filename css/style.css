@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Bangers', system-ui;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    /* Evita barra de rolagem */
+    background-image: url("../img/background.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Nome gigante atrás do personagem */
+.nome {
+    color: #ff3cac;
+    font-size: 6vw;
+    /* Adapta à largura da tela */
+    position: absolute;
+    top: 0,70%;
+    width: 60%;
+    text-align: center;
+    z-index: 1;
+}
+
+/* Imagem principal do personagem */
+.personagem {
+    height: 85vh;
+    /* Ocupa 85% da altura da tela */
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    /* Centraliza exatamente no meio */
+    z-index: 1;
+}
+
+/* Textos da lateral esquerda */
+
+  .textos {
+    position: absolute;
+    bottom: 25px;
+    left: 5%;
+    z-index: 4;/* Sem 'px' */
+    max-width: 360px;
+    color: rgb(255, 255, 255);
+    
+}
+
+/* Menu de avatares no canto inferior direito ou centro */
+.menu {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translate(-50%);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    z-index: 30;
+}
+
+.avatar {
+    width: 95px;
+    height: 135px;
+    border-radius: 400%;
+    object-fit: cover;
+    cursor: pointer;
+
+}
+
+.voce {
+ width: 50px;
+    height: 35px;
+    border-radius: 80%;
+    object-fit: cover;
+    cursor: pointer;
+     border-color:rgb(31, 150, 253)
+
+}
+
+
+.textos h1{
+    color: black;
+    font-size: 78px;
+    z-index:3;
+    line-height: 1.2; /* Aumenta o espaçamento entre "Não é só" e "um jogo" */
+    margin: 10px 0;   /* Dá um respiro acima e abaixo do título */
+    
+}
+
+.etiqueta {
+    font-size: 20px; /* Aumente ou diminua esse número conforme preferir */
+    letter-spacing: 0,50px; /* Dá um leve espaço entre as letras para facilitar a leitura */
+    -webkit-text-stroke: 1px rgb(243, 239, 239); /* Borda preta de 1px ao redor das letras */
+    letter-spacing: 1.5px; /* Ajuda a borda a não colar uma letra na outra */
+    
+}
+
+
+/* Aumenta o "Escolha uma lenda de Dev city..." */
+.texto-apoio {
+    font-size: 20px;
+    line-height: 1.2; /* Evita que as linhas encostem se o texto quebrar */
+    -webkit-text-stroke: 0.75px rgb(255, 255, 255); /* Borda preta de 1px ao redor das letras */
+    letter-spacing: 1.5px; /* Ajuda a borda a não colar uma letra na outra */
+
+}
+
