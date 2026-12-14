@@ -1,0 +1,52 @@
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GTA</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <p class="nome"> Lucia </p>
+    <img class="personagem" src="img/lucia.png" alt="Lucia" />
+
+    <div class="textos">
+
+    <p class="etiqueta">selecione o seu personagem</p>
+     <h1> Não é só <br> um jogo</h1>
+    <p class="texto-apoio">Escolha uma lenda de Dev city, Ou tire uma selfie e vire uma  </p>
+
+
+    </div>
+
+    <div  class="menu">
+     
+        <img onclick="escolherPersonagem('lucia ', 'img/lucia.png', '#ff3cac')" class="avatar" src="img/lucia.png" alt="Lucia">
+
+        <img  onclick="escolherPersonagem('cj' , 'img/cj.png', '#00b2c9')"class="avatar" src="img/cj.png" alt="CJ" >
+
+        <img onclick="escolherPersonagem('jason', 'img/jason.png', '#7ed37e')" class="avatar" src="img/jason.png" alt="Jason">
+        
+       <label class = "voce"> 📸 
+
+        <!--file (arquivos) accept (aceita) image (todas) 
+        hiden(escondido)-->
+
+        <input type="file" accept="image/*" hidden onchange="lerFoto(this)">
+
+       </label>
+
+
+</div>
+<script src="https://js.puter.com/v2/"></script>
+    <script src="script.js"></script>
+
+</body>
+
+
+
+</html> 
